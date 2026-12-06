@@ -7,16 +7,12 @@
 
 Made with [`zensical`](https://zensical.org/).
 
-- install [`uv`](https://docs.astral.sh/uv/) :
-
-```sh
-python3 -m pip install uv
-```
+- install [`uv`](https://docs.astral.sh/uv/), following [the install doc](https://docs.astral.sh/uv/getting-started/installation/) or via `pipx install uv`.
 
 - clone and install dependencies :
 
 ```sh
-uv sync
+uv sync --lock
 ```
 
 - serve website locally :
